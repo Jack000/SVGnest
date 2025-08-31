@@ -1,0 +1,28 @@
+{
+  "name": "svgnest-api",
+  "version": "1.0.0",
+  "description": "SVGnest API for optimal nesting of parts",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "example-multiple": "node examples/api-example-multiple.js",
+    "init-examples": "node src/scripts/init-examples.js",
+    "validate-svg": "node src/scripts/validate-svg.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.19.0",
+    "cors": "^2.8.5",
+    "express": "^4.17.1",
+    "form-data": "^4.0.0",
+    "js-clipper": "^1.0.1",
+    "multer": "^2.0.2",
+    "node-fetch": "^2.6.7",
+    "uuid": "^8.3.2",
+    "xmldom": "^0.6.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.14"
+  }
+}

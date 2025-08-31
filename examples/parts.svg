@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <!-- 零件1 (矩形) -->
+  <rect x="50" y="50" width="100" height="100" fill="none" stroke="black" />
+  
+  <!-- 零件2 (矩形) -->
+  <rect x="200" y="50" width="200" height="50" fill="none" stroke="black" />
+  
+  <!-- 零件3 (圆形) -->
+  <circle cx="500" cy="100" r="50" fill="none" stroke="black" />
+  
+  <!-- 零件4 (椭圆) -->
+  <ellipse cx="650" cy="100" rx="70" ry="40" fill="none" stroke="black" />
+  
+  <!-- 零件5 (多边形) -->
+  <polygon points="100,200 150,250 100,300 50,250" fill="none" stroke="black" />
+  
+  <!-- 零件6 (路径) -->
+  <path d="M300,200 L350,200 L350,300 L250,300 Z" fill="none" stroke="black" />
+</svg>
